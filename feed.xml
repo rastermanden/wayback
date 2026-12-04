@@ -103,54 +103,6 @@ Sagsreference: 80502&#xD;
 </content>
   </entry>
   <entry>
-    <id>82201</id>
-    <title
-      type="text">Test06 servicevindue tirsdag den 1. december fra klokken 10:00 til klokken 16:00</title>
-    <updated>2026-12-02T08:13:32Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82201" />
-    <content
-      type="text">Besked: Test06 servicevindue tirsdag den 1. december fra klokken 10:00 til klokken 16:00
-
-Der er planlagt servicevindue på Test06 tirsdag den 1. december 2026 fra klokken 10:00 til klokken 16:00.
-
-Der vil i tidsrummet være nedetid i testmiljøet på webservices, GraphQL-tjenester, Filudtræk (FTP), Fildownload (HTTPS), dataopdatering og hændelser, samt på testmiljøets Selvbetjening og Datafordeler Administration.  &#xD;
-Register: Alle&#xD;
-Service: Webservice, Hændelser, Dataopdatering, Fildownload (HTTPS), GraphQL, Datafordeler Administration&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 82201&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>81405</id>
-    <title
-      type="text">Test04 og Test06 servicevindue tirsdag den 1. december fra klokken 17:00 til klokken 02:00</title>
-    <updated>2026-12-02T08:13:53Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/81405" />
-    <content
-      type="text">Besked: Test04 og Test06 servicevindue tirsdag den 1. december fra klokken 17:00 til klokken 02:00
-
-18.11.2026: Det planlagte servicevindue flyttes til tirsdag den 1. december fra klokken 17:00 til klokken 02:00.
-
-Der er planlagt servicevindue på Test04 og Test06, tirsdag den 1. december 2026 fra klokken 17:00 til klokken 02:00.
-
-Test-miljøerne vil være utilgængelige i hele perioden både på webservices, Fildownload (HTTPS) og Filudtræk (FTP), samt test-miljøernes Administrationsportal, Selvbetjening og Datafordeler Administration.
-
-Dataopdatering og hændelser på test-miljøerne vil i hele tidsrummet være sat på pause.  &#xD;
-Register: Alle&#xD;
-Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS)&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 81405&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
     <id>81406</id>
     <title
       type="text">PROD servicevindue mandag den 7. december fra klokken 17:30 til klokken 19:30</title>
