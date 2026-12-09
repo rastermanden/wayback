@@ -182,28 +182,6 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
   </entry>
   <entry>
-    <id>81406</id>
-    <title
-      type="text">PROD servicevindue mandag den 7. december fra klokken 17:30 til klokken 19:30</title>
-    <updated>2026-11-17T09:12:44Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/81406" />
-    <content
-      type="text">Besked: PROD servicevindue mandag den 7. december fra klokken 17:30 til klokken 19:30
-
-Der er planlagt servicevindue på PROD mandag den 7. december 2026 klokken 17:30 til klokken 19:30.
-
-Der vil i tidsrummet være nedetid på Fildownload (HTTPS), Filudtræk (FTP), hændelser og dataopdatering.&#xD;
-Register: Alle&#xD;
-Service: Filudtræk (FTP), Hændelser, Dataopdatering, Fildownload (HTTPS)&#xD;
-Status: Planlagt&#xD;
-Sagsreference: 81406&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
     <id>78219</id>
     <title
       type="text">Det er ikke muligt at bruge "Forgot Password/Glemt adgangskode"</title>
